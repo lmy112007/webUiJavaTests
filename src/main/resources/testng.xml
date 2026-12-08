@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="web-ui" parallel="false" thread-count="1" verbose="1">
+    <listeners>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+        <listener class-name="com.autotest.common.db.DbPoolCloser"/>
+    </listeners>
+    <test name="web-ui">
+        <classes>
+            <class name="sample.flow.SauceFlowTest"/>
+            <class name="sample.practice.PracticeTest"/>
+            <class name="sample.order.OrderCleanupTest$InsertOrder"/>
+            <class name="sample.order.OrderCleanupTest$Hotel"/>
+        </classes>
+    </test>
+</suite>

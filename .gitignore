@@ -1,0 +1,12 @@
+target/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+.auth/
+logs/
+test-results/
+allure-results/
+.run.lock

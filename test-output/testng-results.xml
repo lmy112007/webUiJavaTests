@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="5" total="6" passed="0" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-08T15:00:48 CST" name="one-fail" finished-at="2026-12-08T15:00:52 CST" duration-ms="4460">
+    <groups>
+      <group name="ui">
+        <method signature="SauceFlowTest.sortProducts()[pri:0, instance:sample.flow.SauceFlowTest@56276db8]" name="sortProducts" class="sample.flow.SauceFlowTest"/>
+      </group> <!-- ui -->
+    </groups>
+    <test started-at="2026-12-08T15:00:48 CST" name="one-fail" finished-at="2026-12-08T15:00:52 CST" duration-ms="4460">
+      <class name="sample.flow.SauceFlowTest">
+        <test-method is-config="true" signature="openBrowser(java.lang.reflect.Method,org.testng.ITestResult)[pri:0, instance:sample.flow.SauceFlowTest@56276db8]" started-at="2026-12-08T15:00:48 CST" name="openBrowser" finished-at="2026-12-08T15:00:49 CST" duration-ms="1215" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void sample.flow.SauceFlowTest.sortProducts()]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=SauceFlowTest.sortProducts()[pri:0, instance:sample.flow.SauceFlowTest@56276db8] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method signature="sortProducts()[pri:0, instance:sample.flow.SauceFlowTest@56276db8]" started-at="2026-12-08T15:00:49 CST" name="sortProducts" finished-at="2026-12-08T15:00:52 CST" duration-ms="2597" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[价格最低的商品 不相等: 预期=不存在的商品 实际=Sauce Labs Onesie]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: 价格最低的商品 不相等: 预期=不存在的商品 实际=Sauce Labs Onesie
+at com.autotest.common.asserts.ui.UiAssert.assertEqual(UiAssert.java:28)
+at sample.flow.SauceFlowTest.lambda$sortProducts$12(SauceFlowTest.java:175)
+at com.autotest.common.report.AllureStep.lambda$run$1(AllureStep.java:28)
+at io.qameta.allure.Allure.lambda$step$0(Allure.java:113)
+at io.qameta.allure.Allure.lambda$step$1(Allure.java:127)
+at io.qameta.allure.Allure.step(Allure.java:181)
+at io.qameta.allure.Allure.step(Allure.java:125)
+at io.qameta.allure.Allure.step(Allure.java:112)
+at com.autotest.common.report.AllureStep.run(AllureStep.java:27)
+at sample.flow.SauceFlowTest.sortProducts(SauceFlowTest.java:172)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.TestNG.privateMain(TestNG.java:1430)
+at org.testng.TestNG.main(TestNG.java:1394)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sortProducts -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:sample.flow.SauceFlowTest@56276db8]" started-at="2026-12-08T15:00:52 CST" name="closeBrowser" finished-at="2026-12-08T15:00:52 CST" duration-ms="542" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=sortProducts status=FAILURE method=SauceFlowTest.sortProducts()[pri:0, instance:sample.flow.SauceFlowTest@56276db8] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- sample.flow.SauceFlowTest -->
+    </test> <!-- one-fail -->
+  </suite> <!-- one-fail -->
+</testng-results>
